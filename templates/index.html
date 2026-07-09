@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block titulo %}Equipos clasificados{% endblock %}
+{% block contenido %}
+    <h1>Lista de Equipos clasificados a Cuartos de Final</h1>
+    <ul>
+        {% for equipo in equipos_cuartos %}
+            <li>{{ equipo }}</li>
+        {% endfor %}
+    </ul>
+{% endblock %}
